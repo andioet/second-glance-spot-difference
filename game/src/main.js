@@ -161,7 +161,7 @@ const actions = {
   restart() { if (!overlayOpen || G.over) start(G.sceneIdx, G.mode); },
   mute() {
     const m = sfx.toggleMute();
-    $('btnMute').textContent = m ? '♪ Muted M' : '♪ Sound M';
+    $('btnMute').innerHTML = m ? '♪ Muted <kbd>M</kbd>' : '♪ Sound <kbd>M</kbd>';
     toast(m ? 'Sound off.' : 'Sound on.');
     updateHud();
   },

@@ -138,7 +138,7 @@ export function updateHud() {
   }
   const hintBtn = $('btnHint');
   const hintsLeft = SCORE.maxHints - G.hintsUsed;
-  hintBtn.textContent = `💡 Hint (${hintsLeft}) H`;
+  hintBtn.innerHTML = `💡 Hint (${hintsLeft}) <kbd>H</kbd>`;
   hintBtn.classList.toggle('on', !!G.hintMark && performance.now() < G.hintMark.until);
   $('btnLoupe').classList.toggle('on', G.loupe);
   $('btnBlink').classList.toggle('on', G.blink);
