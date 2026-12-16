@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Second Glance — Spot the Difference</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header>
+    <div class="brand"><span class="eye">◉</span><div><h1>SECOND GLANCE</h1><p>spot the difference atelier</p></div></div>
+    <div class="scene-title"><span id="sceneKicker">Scene 1 of 7</span><strong id="sceneName">Amsterdam Canal</strong></div>
+    <div id="counter" aria-live="polite"><strong id="leftNum">10</strong><span>LEFT TO FIND</span></div>
+    <div class="meters">
+      <div class="meter"><label>SCORE</label><strong id="score">0</strong></div>
+      <div class="meter"><label id="clockLabel">TIME</label><strong id="clock">—</strong></div>
+      <div class="meter"><label>STREAK</label><strong id="streak">×0</strong></div>
+    </div>
+  </header>
+  <div id="timerTrack"><div id="timerBar"></div></div>
+  <main id="stage">
+    <div class="leftcol">
+    <section class="panels">
+      <figure class="panel"><figcaption>ORIGINAL</figcaption><canvas id="cvA" width="528" height="396"></canvas></figure>
+      <div class="vs">≠</div>
+      <figure class="panel"><figcaption>THE TWIN</figcaption><canvas id="cvB" width="528" height="396"></canvas></figure>
+    </section>
+    <div id="strip">
+      <div class="strip-box"><label>PROGRESS</label><div id="pips"></div><span id="pipText"></span></div>
+      <div class="strip-box"><label>MODE</label><div id="modeSeg">
+        <button data-seg="relaxed">Relaxed</button><button data-seg="classic">Classic</button><button data-seg="blitz">Blitz 2×</button>
+      </div><span>switching restarts the scene</span></div>
+      <div class="strip-box tip"><label>ATELIER TIP</label><p id="tipText">Hold <kbd>B</kbd> to blink-compare — changes flicker. Press <kbd>Z</kbd> for the mirrored 2× loupe.</p></div>
+    </div>
+    </div>
+    <aside id="side">
+      <h2>Field notes</h2>
+      <p id="modeLine">Classic · find every change</p>
+      <ol id="foundList"></ol>
+      <div id="toast" aria-live="polite">Click either picture where they disagree.</div>
+    </aside>
+    <div id="overlay" class="hidden"></div>
+  </main>
+  <footer>
+    <button id="btnMenu">☰ Scenes</button>
+    <button id="btnHint">💡 Hint <kbd>H</kbd></button>
+    <button id="btnLoupe">🔍 Loupe 2× <kbd>Z</kbd></button>
+    <button id="btnBlink">◐ Blink <kbd>B</kbd></button>
+    <button id="btnPause">⏸ Pause <kbd>P</kbd></button>
+    <button id="btnRestart">↺ Restart <kbd>R</kbd></button>
+    <button id="btnMute">♪ Sound <kbd>M</kbd></button>
+    <button id="btnHelp">? Help</button>
+    <span class="foot-note">Arrows/WASD + Enter works too</span>
+  </footer>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
